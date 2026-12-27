@@ -1,0 +1,6 @@
+{
+  "name": "ML Field Guide — Support de Cours FR / AR",
+  "description": "Support de cours interactif et bilingue (Français / العربية) couvrant l'Introduction au Machine Learning, k-NN, SVM et la reconnaissance de forme (HOG & LBP), avec explications de code Python, diagrammes Mermaid et suivi de progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
